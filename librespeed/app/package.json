@@ -1,0 +1,25 @@
+{
+  "name": "NodeSpeedtest",
+  "version": "1.0.2",
+  "description": "HTML5 Speedtest with NodeJS Backend",
+  "main": "src/Speedtest.js",
+  "repository": "https://github.com/dunklesToast/NodeSpeedtest",
+  "license": "MIT",
+  "private": false,
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.1",
+    "express": "^4.22.1",
+    "gps-distance": "^0.0.4",
+    "multer": "^2.1.1",
+    "pg": "^8.20.0",
+    "random-bytes": "^1.0.0",
+    "request": "^2.85.0"
+  },
+  "pkg": {
+    "assets": [
+      "src/public/**/*"
+    ]
+  },
+  "bin": "src/SpeedTest.js"
+}
